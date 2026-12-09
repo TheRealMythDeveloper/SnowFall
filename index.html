@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8">
+    </head>
+    <body>
+ 
+    </body>
+</html> 
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Christmas Atlas</title>
+
+    <link rel="stylesheet" href="style.css">
+    <!-- Leaflet map -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+
+</head>
+
+<body>
+
+    <div class="app">
+        <!-- Top navigation -->
+        <header class="topbar">
+
+            <div class="brand">
+                <span class="brand-icon">✦</span>
+                <div>
+                    <h1>Christmas Atlas</h1>
+                    <p>GLOBAL CHRISTMAS NETWORK</p>
+                </div>
+            </div>
+
+            <div class="network-status">
+                <span class="status-dot"></span>
+                NETWORK ONLINE
+            </div>
+
+        </header>
+
+        <!-- Main application -->
+        <main class="main-layout">
+            <!-- Map section -->
+            <section class="map-section">
+                <div class="map-heading">
+                    <div>
+                        <h2>Global Overview</h2>
+                        <p>Explore Christmas around the world</p>
+                    </div>
+
+                    <div class="map-controls">
+                        <span>LIVE MAP</span>
+                    </div>
+                </div>
+                <div id="map"></div>
+
+                <div class="map-legend">
+                    <span>Active celebrations</span>
+                    <span>Santa's location</span>
+                    <span>Upcoming events</span>
+                </div>
+
+            </section>
+
+
+            <!-- Information sidebar -->
+            <aside class="sidebar">
+                <section class="panel">
+                    <h3>Global Statistics</h3>
+
+                    <div class="stat">
+                        <span>Countries tracked</span>
+                        <strong id="countryCount">195</strong>
+                    </div>
+
+                    <div class="stat">
+                        <span>Active events</span>
+                        <strong id="eventCount">0</strong>
+                    </div>
+
+                    <div class="stat">
+                        <span>Santa's status</span>
+                        <strong id="santaStatus">Preparing</strong>
+                    </div>
+
+                </section>
+                <section class="panel country-panel">
+                    <h3>Country Information</h3>
+                    <div id="countryInfo">
+                        <p>Select a country on the map to explore its Christmas activities.</p>
+                    </div>
+                </section>
+
+
+                <section class="panel activity-panel">
+                    <h3>Global Activity Feed</h3>
+                    <div id="activityFeed">
+                        <p>Waiting for activity updates...</p>
+                    </div>
+                </section>
+            </aside>
+        </main>
+        <footer>
+            CHRISTMAS ATLAS © 2026
+            <span>Geographic data © OpenStreetMap contributors</span>
+        </footer>
+
+    </div>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
