@@ -40,7 +40,7 @@ const activities = [
     },
     {
         country: "Australia",
-        location: [-33.8688, 151.2093],
+        location: [-33.8688, 141.2093],
         event: "Christmas celebrations",
         status: "Upcoming"
     },
@@ -52,7 +52,7 @@ const activities = [
     },
     {
         country: "United States",
-        location: [40.7128, -74.0060],
+        location: [40.7128, -90.0060],
         event: "Christmas preparations",
         status: "Upcoming"
     },
